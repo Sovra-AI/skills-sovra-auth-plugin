@@ -1,0 +1,4 @@
+{
+  "name": "skills-sovra-auth-plugin",
+  "description": "Use local identity or sign in to your own server, with secure desktop and Kubernetes integrations."
+}
